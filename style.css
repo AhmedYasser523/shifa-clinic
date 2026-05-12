@@ -1,0 +1,660 @@
+* {
+  margin: 0; /* شيل مسافة الخارجية من موقع كلة*/
+  padding: 0; /* شيل مسافة الداخلية من موقع كلة*/
+  box-sizing: border-box;
+  font-family: Arial, sans-serif; /* نوع الخط*/
+  scroll-behavior: smooth; /* حركة ناعمة */
+
+  /* =========================================
+   1. شريط التنقل (الثابت)
+   احمد ياسر -منةالله
+========================================= */
+}
+.navbar {
+  background-color: rgba(255, 255, 255, 0.885); /* لون ناف بار */
+  display: flex; /*  بتخليهم افغي   */
+  justify-content: space-between; /* بتفصل عناصر يمين وشمال   */
+  align-items: center; /*  بتسنتر ف النص  */
+  padding: 5px 40px; /*   المساقة الداخلية ارتفاع وعرض*/
+  position: fixed; /* بيثبت الشريط ناف فوق */
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2); /* ظل للناف بار*/
+  top: 0; /* إلزق في السقف */
+  right: 0; /* إلزق في اليمين */
+  left: 0; /* إلزق في الشمال */
+  z-index: 10; /* هو اساس فوق كل العناصر */
+}
+
+
+
+
+/* اللوجو وكلمة عيادة الشفاء */
+.logo-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* اللوجو */
+.logo-icon {
+  width: auto;
+  height: 50px;
+}
+
+/* كلمة عيادة الشفاء */
+.logo-text {
+  color: rgb(0, 104, 241); /* لون اسم عبادة الشفاء  */
+  font-size: 24px;    /*حجم كلمة */
+  font-weight: bold;   /* خط عريض*/
+  font-family: "Lalezar", sans-serif;
+}
+
+/* لينكات الناف بار */
+.navbar-link a {
+  color: rgb(0, 0, 0);   /* لون اللينك*/
+  margin: 0 20px;     /*المسافة بين اللينكات */
+  text-decoration: none;   /*بيشيل خط اللي تحت اللينكات */
+}
+
+/* هافر اللينكات */
+.navbar-link a:hover {
+  color: blue;
+  
+}
+
+/* زر تسجبل الان */
+.navbar button {
+  background-color: rgb(12, 97, 255);
+  color: rgb(255, 255, 255);
+  font-size: 15px;
+  font-weight: bold;
+  border-radius: 20px; /* حواف ناعمة*/
+  width: 70px;
+  height: 30px;
+  border: 0cm;      /* مفيش برواز حوالين الزر*/
+  cursor: pointer;       /* عند وقوف عند الزر يظهر ايد*/
+  transition: 0.3s;
+  box-shadow: 0px 3px 15px rgba(0, 0, 0, 0.26);
+}
+
+/* هافر زر تسجبل الدخول */
+.navbar button:hover {
+  background-color: #ffffff;
+  color: rgb(30, 116, 255, 0.8);
+  transform: scale(1.1); /* تكبر شوية */
+}
+
+/* ==========================
+   2. صورة الخلفية
+============================== */
+
+.hero-section {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.53)), url("img/background.png");
+  background-size: cover;
+  background-position: center;
+  height: 100vh; /* طول الشاشة بالكامل */
+  width: 100%;
+
+  /* توسيط الكلام */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* تنسيق الكلام المكتوب على الصورة */
+.hero-text {
+  text-align: center;
+  color: white;
+}
+
+/* تنسيق كلمة رعايتك الصحية هيا اولويتنا */
+.hero-text h1 {
+  font-size: 50px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); /* ضل خفيف للكلام */
+}
+
+/* تنسيق كلمة نقدم لك */
+.hero-text p {
+  font-size: 24px;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+  margin: 40px;
+}
+
+/* زر تسجيل الان */
+.hero-text button {
+  background-color: gold;
+  color: black;
+  font-weight: bold;
+  border-radius: 20px;
+  width: 70px;
+  height: 40px;
+  border: 0cm;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* ==========================
+   2. الموضوع
+============================== */
+/* حاوية الابوت */
+.about-section {
+  background-color: rgb(245, 255, 241);
+  height: 600px;
+  align-items: center;
+  padding: 30px 100px;
+}
+
+
+.about-t h1 {
+  text-align: right;
+  color: #023e8a;
+}
+
+.about-t li {
+  text-align: right;
+  font-size: 20px;
+}
+
+.about-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.about-text h1 {
+  color: black;
+}
+
+.about-text p {
+  font-size: 20px;
+  margin-bottom: 50px;
+  max-width: 700px;
+}
+
+.about-section img {
+  width: 500px;
+  border-radius: 10px;
+}
+
+/* =========================================
+  قسم الخدمات
+   ========================================= */
+/* دي حاوية اللي شايلة كل حاجو في قسم الخدمات */
+.services {
+  background-color: #f4f4f4;
+  height: 1600px;
+  padding: 100px 5px;
+  text-align: center;
+}
+
+/* ده عنوان */
+.services h1 {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+/* دي حاوية الكروت */
+.services-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* دي الكروت */
+.card-services {
+  width: 300px;
+  height: 270px;
+  margin: 5px;
+  background-color: #fafaf4;
+  border-radius: 15px;
+  transition: 0.3s;
+  box-shadow: 0 5px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* هاقر الكروت  */
+.card-services:hover {
+  background-color: #b1c1e9;
+  transform: translateY(-10px);
+}
+
+/* الصورة اللي فوق الكارت */
+.card-services img {
+  width: 100%;
+  height: 150px;
+   border-radius: 15px;
+}
+
+/* ده العنوان اللي تحت الصورة (التخصص) */
+.card-services h3 {
+  color: #579f28;
+  font-size: 25px;
+}
+
+/* وصف الصورة */
+.card-services p {
+  color: #1e3a5f;
+  margin-bottom: 15px;
+}
+
+/* زر اللي تحت الصورة (التفاصيل والحجز) */
+.card-services button {
+  color: #000000;
+  font-size: 15px;
+  background-color: gold;
+  border-radius: 10px;
+  border: 0;
+  width: 100px;
+  height: 30px;
+}
+
+/* هافر زر (التقاصيل والحجز */
+.card-services button:hover {
+  background-color: rgb(255, 255, 255);
+  color: red;
+  cursor: pointer;
+}
+
+/*  hr الخط اللي تحت الكروت*/
+
+hr {
+  margin: 30px;
+  color: #9ae7ff;
+}
+
+/* =========================================
+  جدول المواعيد 
+   ========================================= */
+/* عنوان الجدول */
+.text-table {
+  margin: 50px;
+  text-align: center;
+}
+
+/* دة جدول */
+.table {
+  width: 90%;
+  margin: 80px;
+  border-collapse: collapse;
+}
+/* ده صف الرئيسي*/
+.table th {
+  background-color: #b5b5b5;
+  padding: 15px;
+  border: 1px solid #000000;
+}
+
+/* صفوف الداخلية */
+.table td {
+  background-color: #ffffff29;
+  padding: 15px;
+  border: 1px solid #000000;
+}
+
+/* =========================================
+  قسم الفريق
+   ========================================= */
+
+   
+
+
+/* دي حاوية قسم الفريق */
+.team-containar {
+  padding: 50px 20px;
+  background-color: #fff5df;
+  text-align: center;
+  height: 900px;
+}
+
+
+.team-containar h2 {
+  font-size: 40px;
+}
+
+/* دي حاوية اللي شايلة الكروت */
+.team-card {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding-top: 40px;
+}
+
+/* الكروت */
+.card {
+  background-color: rgb(255, 248, 235); /* لون الكروت */
+  padding: 20px 5px; /* مسافة داخلية */
+  border-radius: 15px; /* حواف ناعمة */
+  width: 250px; /* عرض الكارت */
+  height: 350px; /* طول الكارت */
+  text-align: center; /* بيخلي نص اللي داخل الكارت في المنتصف */
+  margin: 1px; /* مسافة خارجية بين الكروت */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* ظل خلف الكارت */
+  transition: 0.5s; /* سرعة حركة الكارت */
+}
+
+/* هافر الكارت */
+.card:hover {
+  background-color: rgb(0, 255, 89);
+  transform: translateY(-5px);
+  transition: 0.2s;
+}
+
+/* الصور داخل الكارت */
+.card img {
+  width: 200px;
+  height: 230px;
+  border-radius: 30px;
+  margin-bottom: 20px;
+  object-fit: cover; /* يمنع تشوه الصورة */
+  border: 3px solid #2c7be5; /* إطار  */
+}
+/* عنوان الصورة (الاسم كل شخص) */
+.card h3 {
+  color: rgb(0, 0, 0);
+  margin-bottom: 10px;
+}
+/* وصف كل شخص (تخصصة) */
+.card p {
+  color: rgb(0, 51, 255);
+}
+
+/* تأثير عند مرور الماوس */
+.card img:hover {
+  transform: scale(1.1); /* تكبر شوية */
+  transition: 0.5s;
+}
+
+/* =========================================
+   تنسيق قسم الحجز (الخلفية والحاوية)
+   ========================================= */
+.booking-section {
+  background-color: #ffffff; /* لون رمادي فاتح جداً يبرز الفورم */
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.booking-section h2 {
+  color: rgb(57, 97, 255); /* اللون الأزرق الأساسي للعيادة */
+  margin-bottom: 30px;
+  font-size: 32px;
+  text-align: center;
+}
+
+
+.containar-form{
+  display: flex;
+  justify-content:center;
+  align-items: center;
+  background-color: #ffffff;
+  width: 100%;
+
+
+
+}
+.cont-img img {
+  width: 350px;
+  height: 500px;
+  border-radius: 0px 16px 15px 0px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08); /* ضل ناعم بيدي بروز شيك */
+
+}
+
+/* =========================================
+   تنسيق الفورم نفسه (نظام الكارت)
+   ========================================= */
+.booking-section form {
+  background-color: white;
+  padding: 40px;
+  border-radius: 15px 0px 0px 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08); /* ضل ناعم بيدي بروز شيك */
+  width: 100%;
+  max-width: 400px; /* أقصى عرض عشان ميمطش في الشاشات الكبيرة */
+  display: flex;
+  flex-direction: column;
+  gap: 20px; /* مسافة متساوية بين كل الحقول من غير مارجن */
+
+}
+
+
+/* =========================================
+   تنسيق حقول الإدخال (Inputs & Select)
+   ========================================= */
+.booking-section input,
+.booking-section select {
+  width: 100%;
+  padding: 15px;
+  border: 2px solid #e1e5ee;
+  border-radius: 8px;
+  font-size: 16px;
+  font-family: inherit; /* عشان ياخد نفس خط الموقع */
+  color: #333;
+  transition: all 0.3s ease; /* نعومة في الحركة */
+}
+
+/* تأثير لما المريض يدوس جوه الخانة عشان يكتب */
+.booking-section input:focus,
+.booking-section select:focus {
+  border-color: rgb(57, 97, 255); /* حدود زرقاء */
+  outline: none;
+  box-shadow: 0 0 8px rgba(57, 97, 255, 0.2); /* توهج أزرق خفيف */
+}
+
+/* =========================================
+   تنسيق زرار "تأكيد الحجز"
+   ========================================= */
+.booking-section button {
+  background-color: rgb(57, 97, 255);
+  color: white;
+  padding: 16px;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: all 0.3s ease;
+}
+
+/* تأثير لما الماوس ييجي على الزرار */
+.booking-section button:hover {
+  background-color: rgb(40, 70, 200); /* أزرق أغمق سنة */
+  transform: translateY(
+    -2px
+  ); /* الزرار بيطلع لفوق ملي واحد بيدي إحساس بالضغط */
+  box-shadow: 0 5px 15px rgba(57, 97, 255, 0.4);
+}
+
+/* =========================================
+   1.نتيجة
+========================================= */
+.test{
+  text-align: center;
+  align-items: center;
+  background-color: #15ff003c;
+  width: 300px;
+  margin: 0px 550px;
+  margin-bottom: 30px;
+  padding: 20px 20px;
+  border-radius: 20px;
+  box-shadow: 0px -8px 2px rgb(8, 0, 255);
+
+}
+
+.test:hover{
+  background-color: #9ae7ff;
+
+}
+
+.test button{
+    background-color: rgb(12, 97, 255);
+  color: rgb(255, 255, 255);
+  font-size: 15px;
+  font-weight: bold;
+  border-radius: 20px; /* حواف ناعمة*/
+  width: 80px;
+  height: 40px;
+  border: 0cm;      /* مفيش برواز حوالين الزر*/
+  cursor: pointer;       /* عند وقوف عند الزر يظهر ايد*/
+  transition: 0.3s;
+  box-shadow: 0px 3px 15px rgba(0, 0, 0, 0.26);
+  margin-bottom: 30px;
+
+}
+
+.test button:hover{
+  background-color: #ffffff;
+  color: #023e8a;
+    transform: scale(1.1);
+
+
+}
+
+.test h2{
+  margin-bottom: 30px;
+
+}
+
+
+/* =========================================
+   1.تواصل
+========================================= */
+
+.contact-section {
+  padding: 60px 100px;
+  background: #f8f9fa;
+  text-align: center;
+}
+
+.contact-section h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+  color: #0077b6;
+}
+
+.contact-container {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+}
+
+.contact-form,
+.contact-map {
+  flex: 1;
+  min-width: 300px;
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  background: white;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.contact-form textarea {
+  height: 150px;
+  resize: none;
+}
+
+.contact-form button {
+  padding: 15px;
+  background: #0077b6;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background: #023e8a;
+}
+
+.contact-map iframe {
+  border-radius: 15px;
+  min-height: 100%;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* =========================================
+   1. FOOTER
+========================================= */
+.footer {
+  background: #1e3a5f;
+  color: white;
+  padding: 40px 20px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-box {
+  width: 250px;
+}
+
+.footer-box h3 {
+  margin-bottom: 15px;
+}
+
+.footer-box a {
+  display: block;
+  color: #ddd;
+  text-decoration: none;
+  margin-bottom: 8px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.social-icons i {
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.footer-box a:hover {
+  color: #00c3ff;
+}
+
+.footer p {
+  color: #ccc;
+}
+
+.copyright {
+  text-align: center;
+  margin-top: 20px;
+  border-top: 1px solid #ffffff33;
+  padding-top: 15px;
+}
+
+.video {
+  width: 60%;
+  border-radius: 10px;
+  margin-right: 250px;
+  margin-top: 20px;
+}
+
+.video-continar {
+  background-color: #b4d4ff;
+  height: 500px;
+}

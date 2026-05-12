@@ -1,0 +1,173 @@
+
+        /* =========================================
+   تنسيقات الصفحات الفرعية (التخصصات)
+========================================= */
+
+/* الهيرو الخاص بصفحات التخصصات */
+.specialty-hero {
+    height: 50vh; 
+    background-image: linear-gradient(rgba(0, 0, 0, 0.372), rgba(0, 0, 0, 0.309)), url('img/back-internal..png');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    margin-top: 60px; /* لتعويض مساحة الناف بار الثابت */
+}
+
+/* قسم التفاصيل والخدمات */
+.specialty-details-section {
+    padding: 60px 10%; 
+    background-color: #ffffff; 
+    line-height: 1.8;
+}
+
+/* مقدمة التخصص (الصورة والنص) */
+.specialty-intro {
+    text-align: center; 
+    margin-bottom: 40px;
+}
+
+.specialty-icon {
+    width: 150px; 
+    margin-bottom: 20px;
+}
+
+.specialty-title {
+    color: #023e8a; 
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.specialty-desc {
+    font-size: 18px; 
+    color: #555; 
+    max-width: 800px; 
+    margin: 0 auto;
+}
+
+/* حاوية كروت الخدمات والمميزات */
+.specialty-cards-container {
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 30px; 
+    justify-content: center;
+}
+
+/* كارت التفاصيل الواحد */
+.specialty-card {
+    flex: 1; 
+    min-width: 300px; 
+    background: #f9fbfd; 
+    padding: 30px; 
+    border-radius: 15px; 
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.specialty-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* عناوين الكروت بألوان مختلفة */
+.specialty-card h3.green-title {
+    color: #579f28; 
+    margin-bottom: 15px;
+}
+
+.specialty-card h3.blue-title {
+    color: #023e8a; 
+    margin-bottom: 15px;
+}
+
+/* القوائم داخل الكروت */
+.specialty-card ul {
+    list-style-position: inside; 
+    color: #333; 
+    font-size: 16px;
+}
+
+.specialty-card ul li {
+    margin-bottom: 10px;
+}
+/* =========================================
+   تنسيق قسم الحجز السريع داخل صفحات التخصصات
+========================================= */
+.booking-section-specialty {
+    padding: 60px 10%;
+    background-color: #f0f7ff; /* لون خلفية سماوي فاتح جداً هادي */
+    text-align: center;
+}
+
+.booking-section-specialty h2 {
+    color: rgb(57, 97, 255);
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.booking-section-specialty p {
+    color: #555;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+/* تنسيق كارت الفورم السريع */
+.specialty-booking-form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto; /* سنترة الفورم في النص */
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* تنسيق الحقول */
+.specialty-booking-form input,
+.specialty-booking-form select {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #e1e5ee;
+    border-radius: 8px;
+    font-size: 15px;
+    color: #333;
+    transition: 0.3s;
+}
+
+.specialty-booking-form input:focus,
+.specialty-booking-form select:focus {
+    border-color: rgb(57, 97, 255);
+    outline: none;
+    box-shadow: 0 0 8px rgba(57, 97, 255, 0.1);
+}
+
+/* زرار التأكيد */
+.specialty-booking-form button {
+    background-color: rgb(57, 97, 255);
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.specialty-booking-form button:hover {
+    background-color: rgb(40, 70, 200);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(57, 97, 255, 0.3);
+}
+
+
+
+
+

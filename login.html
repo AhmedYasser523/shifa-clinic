@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<style>
+*{
+    margin:0 ;
+    padding: 0;
+
+
+}
+
+body{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('img/background.png'); 
+    height: 100vh;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+
+}
+
+
+
+.login-continar{
+    position: relative;
+background-color: rgba(255, 255, 255, 0.525);
+width: 370px;
+padding: 40px;
+border-radius: 30px;
+box-shadow: 2px 5px rgba(0,0,0,0.3);
+
+}
+
+.login-continar h1{
+    text-align: center;
+    margin-bottom: 20px;
+
+}
+
+.input-group{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+
+}
+
+
+.input-group input{
+    width: 100%;
+    padding: 15px 20px;
+    background-color: rgb(197, 197, 197);
+    font-size: 16px;
+    color: rgb(0, 0, 0);
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 5px rgb(0, 51, 255);
+
+
+
+}
+
+.form-options{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 25px;
+
+
+}
+
+
+.login-btn {
+    width: 100%;
+    background-color: blue;
+    padding: 15px;
+    border: none;
+    border-radius: 15px;
+    font-size: 20px;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+
+}
+
+
+.login-btn:hover{
+    background-color: rgb(113, 113, 255);
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2)
+
+}
+
+
+.register-link{
+    margin-top: 20px;
+    text-align: center;
+    font-size: 17px;
+
+
+
+
+
+}
+
+
+
+
+
+
+</style>
+
+
+<body>
+    
+
+<div class="login-continar">
+    <h1>تسجيل الدخول</h1>
+<form action="index.html" method="get">
+    <div class="input-group">
+    <label for="البريد الالكتروني"></label>
+    <input type="email" placeholder="أدخل بريدك الإلكتروني" required>
+    </div>
+
+ <div class="input-group">
+    <label for="كلمة المرور"></label>
+    <input type="password" placeholder="أدخل كلمة المرور" required>
+    </div>
+
+    <div class="form-options">
+<label>
+    <input type="checkbox"> تذكرني</label>
+
+    <a href="#" >هل نسيت كلمة المرور</a>
+
+    </div>
+<a href="index.html"><button class="login-btn">ادخل</button></a>
+
+<p class="register-link">ليس لديك حساب؟<a href="#">سجل الان </a></p>
+</form>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+

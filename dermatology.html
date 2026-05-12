@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عيادة الشفاء - قسم أمراض الجلدية والتجميل والليزر</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="specialty.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&display=swap" rel="stylesheet">
+ </head>  
+<body>
+
+     <!--احمد ياسر - منةالله  -->
+    <!-------- (nav bar)شريط التنقل---------->
+    <nav class="navbar">
+     <div class="logo-group">
+        <img class="logo-icon" src="img/logo.png" alt="لوجو" > 
+        <span class="logo-text">عيادة الشفاء</span>
+     </div>
+        <div class="navbar-link">
+            <a href="index.html">الرئيسية</a>
+            <a href="index.html#services">الخدمات</a>
+            <a href="index.html#team">الفريق</a>
+            <a href="contact_us.html">اتصل بنا</a>
+            <a href="#form">
+            <button>احجزالان</button></a>
+        </div>
+    </nav>
+
+    
+    <header class="specialty-hero" style="background-image: linear-gradient(rgba(0, 0, 0, 0.372), rgba(0, 0, 0, 0.309)), url('images/hero-dermatology.png');">
+        <div class="hero-text">
+            <h1>قسم أمراض الجلدية والتجميل والليزر</h1>
+            <p>لبشرة تشع نضارة وجمالاً.. رعاية متخصصة تليق بك</p>
+        </div> 
+    </header>
+
+    <section class="specialty-details-section">
+        <div class="specialty-intro">
+            <img src="img/leather.png" alt="أيقونة الجلدية" class="specialty-icon">
+            <h2 class="specialty-title">جمال بشرتك وصحتها مسئوليتنا</h2>
+            <p class="specialty-desc">
+                يوفر قسم أمراض الجلدية والتجميل والليزر في عيادة الشفاء رعاية شاملة ومتطورة لكافة مشاكل الجلد والبشرة والشعر. فريقنا المكون من استشاريين وأخصائيين ذوي خبرة عالمية يدمج الخبرة الطبية المتقدمة مع أحدث تقنيات الليزر والتجميل، لضمان تشخيص دقيق وخطط علاجية مخصصة تناسب كل حالة، مع التركيز على الوقاية والمتابعة الدقيقة لضمان أفضل النتائج واستقرار صحتك وجمالك.
+            </p>
+        </div>
+
+        <div class="specialty-cards-container">
+            <div class="specialty-card">
+                <h3 class="green-title">ماذا نعالج؟</h3>
+                <ul>
+                    <li>علاج حب الشباب وآثاره بأحدث التقنيات.</li>
+                    <li>تشخيص وعلاج تساقط الشعر ومشاكل فروة الرأس.</li>
+                    <li>علاج الإكزيما والصدفية والتهابات الجلد المزمنة.</li>
+                    <li>الفحص الشامل لسرطان الجلد وعلاج الأورام الحميدة.</li>
+                    <li>تجميل الجلد المتقدم (الفيلر، البوتوكس، الخيوط التجميلية).</li>
+                    <li>إزالة الشعر بالليزر وتجديد البشرة بأحدث الأجهزة.</li>
+                </ul>
+            </div>
+
+            <div class="specialty-card">
+                <h3 class="blue-title">لماذا تختار عيادة الشفاء؟</h3>
+                <ul>
+                    <li><strong>تقنيات ليزر متطورة:</strong> تشخيص دقيق لعمق الجلد واستخدام ليزر مُتخصص وآمن.</li>
+                    <li><strong>بروتوكولات علاج دولية:</strong> نعتمد أحدث الأبحاث المعتمدة عالمياً لضمان النتائج.</li>
+                    <li><strong>فريق طبي متخصص:</strong> نخبة من الاستشاريين والأخصائيين ذوي الخبرة العالمية.</li>
+                    <li><strong>ملف طبي إلكتروني ومتابعة مستمرة:</strong> لضمان خطة علاجية مخصصة ومتابعة دقيقة للتاريخ المرضي.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="booking-section-specialty" id="form">
+        <h2>احجز موعدك في قسم الجلدية</h2>
+        <p>لا تؤجل صحة بشرتك وجمالك، سجل بياناتك وسنتواصل معك فوراً.</p>
+
+        <form class="specialty-booking-form" action="https://alshifaclinic2026.app.n8n.cloud/webhook/aa7292c7-29ab-4f43-99b8-8ba830dfc0b6" method="post">
+            
+            <input type="hidden" name="specialty" value="جلدية">
+
+            <input type="text" name="patient_name" placeholder="الاسم بالكامل" required>
+            <input type="tel" name="patient_phone" placeholder="رقم التليفون" required>
+            
+            <select name="doctor_name" required>
+                <option value="" disabled selected>اختر الطبيب (اختياري)</option>
+                <option value="د. منة طارق">د. منة طارق (أخصائية أمراض الجلدية والليزر)</option>
+                <option value="د. سوزان جرجس">د. سوزان جرجس (استشاري جراحة التجميل)</option>
+            </select>
+            
+            <input type="email" name="patient_email" placeholder="البريد الإلكتروني">
+
+            <button type="submit">تأكيد طلب الحجز</button>
+        </form>
+    </section>
+
+    <script>
+        const specialtyForm = document.querySelector('.specialty-booking-form');
+
+        specialtyForm.addEventListener('submit', function(e) {
+            e.preventDefault(); 
+
+            // لينك n8n الموحد بتاعك (يرجى التأكد منه)
+            const webhookUrl = 'https://alshifaclinic2026.app.n8n.cloud/webhook/aa7292c7-29ab-4f43-99b8-8ba830dfc0b6';
+            
+            const formData = new FormData(specialtyForm);
+
+            fetch(webhookUrl, {
+                method: 'POST',
+                body: formData
+            })
+            .then(response => {
+                // رسالة نجاح مخصصة لقسم الجلدية
+                alert('تم تسجيل طلبك بنجاح في قسم الجلدية! ✨ هنتواصل معاك قريباً لتأكيد الموعد.');
+                specialtyForm.reset(); 
+            })
+            .catch(error => {
+                alert('عفواً، حدث خطأ. يرجى المحاولة مرة أخرى.');
+            });
+        });
+    </script>
+</body>
+</html>
